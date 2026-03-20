@@ -1,1 +1,10 @@
-<Solution />
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Catalog.Api/Catalog.Api.csproj" Id="694492b1-23c2-44a0-ab4e-508b73ab6d35" />
+    <Project Path="src/eShop.AppHost/eShop.AppHost.csproj" Id="6e415b7c-1cf0-43d1-9b1b-ffe9376936ba" />
+    <Project Path="src/eShop.ServiceDefaults/eShop.ServiceDefaults.csproj" Id="5f4e0976-b5a7-4033-9cae-9f6bcd30f22d" />
+  </Folder>
+</Solution>
