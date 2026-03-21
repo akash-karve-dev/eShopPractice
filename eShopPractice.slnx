@@ -1,9 +1,13 @@
 <Solution>
   <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
     <File Path="Directory.Packages.props" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="src/Catalog.Api/Catalog.Api.csproj" Id="694492b1-23c2-44a0-ab4e-508b73ab6d35" />
+    <Project Path="src/Catalog.Application/Catalog.Application.csproj" Id="2a951b16-b20e-410f-90f5-2e62849b17ff" />
+    <Project Path="src/Catalog.Domain/Catalog.Domain.csproj" Id="850b45fb-50b7-4755-bf82-2bc17d52ee89" />
+    <Project Path="src/Catalog.Infrastructure/Catalog.Infrastructure.csproj" Id="28411f3f-d210-4c4d-a636-c1190313d1fa" />
     <Project Path="src/eShop.AppHost/eShop.AppHost.csproj" Id="6e415b7c-1cf0-43d1-9b1b-ffe9376936ba" />
     <Project Path="src/eShop.ServiceDefaults/eShop.ServiceDefaults.csproj" Id="5f4e0976-b5a7-4033-9cae-9f6bcd30f22d" />
   </Folder>
